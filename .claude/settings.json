@@ -1,0 +1,10 @@
+{
+  "disableClaudeAiConnectors": true,
+  "enabledPlugins": {
+    "github@synced": false,
+    "cowork-plugin-management@synced": false
+  },
+  "permissions": {
+    "deny": ["mcp__plugin_github_github__*"]
+  }
+}
